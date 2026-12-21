@@ -1,0 +1,376 @@
+{
+  "what": "Written by tools/build-own-scripts.mjs; read by src/community/own-scripts.ts.",
+  "scripts": [
+    {
+      "name": "no12",
+      "author": "pinktentacle",
+      "description": "a pocket operator rhythm machine: sixteen sounds, patterns, and the PO-12's effects",
+      "tags": [
+        "drums",
+        "sequencer",
+        "sampler"
+      ],
+      "repo": "https://github.com/pinktentacle/no12",
+      "cover": "screenshots/playing.png"
+    },
+    {
+      "name": "poche",
+      "author": "pinktentacle",
+      "description": "a drum machine for your pocket: sixteen synthesised sounds, sixteen steps, effects you punch in",
+      "tags": [
+        "drums",
+        "sequencer",
+        "synth"
+      ],
+      "repo": "https://github.com/pinktentacle/poche",
+      "cover": "screenshots/playing.png"
+    },
+    {
+      "name": "remous",
+      "author": "pinktentacle",
+      "description": "three pools of small creatures that make music as you play with them",
+      "tags": [
+        "generative",
+        "toy",
+        "grid"
+      ],
+      "repo": "https://github.com/pinktentacle/remous",
+      "cover": "screenshots/stones.png"
+    },
+    {
+      "name": "nianfo",
+      "author": "pinktentacle",
+      "description": "a wall of loop players inspired by the Buddha Machine: editions, pitch, effects",
+      "tags": [
+        "ambient",
+        "loops",
+        "drone"
+      ],
+      "repo": "https://github.com/pinktentacle/nianfo",
+      "cover": "screenshots/wall.png"
+    },
+    {
+      "name": "rainforest",
+      "author": "pinktentacle",
+      "description": "a rainforest, alive: rain, birds, monkeys, frogs and storms, with the forest on screen",
+      "tags": [
+        "ambient",
+        "generative",
+        "field recording"
+      ],
+      "repo": "https://github.com/pinktentacle/rainforest",
+      "cover": "screenshots/dawn.png"
+    },
+    {
+      "name": "fireflies",
+      "author": "pinktentacle",
+      "description": "a summer meadow at night, where fireflies learn to flash together",
+      "tags": [
+        "ambient",
+        "generative",
+        "grid"
+      ],
+      "repo": "https://github.com/pinktentacle/fireflies",
+      "cover": "screenshots/night.png"
+    },
+    {
+      "name": "mycelium",
+      "author": "pinktentacle",
+      "description": "a fungus under the forest floor: feed it, touch it, and hear the signals it carries",
+      "tags": [
+        "ambient",
+        "generative",
+        "grid"
+      ],
+      "repo": "https://github.com/pinktentacle/mycelium",
+      "cover": "screenshots/summer.png"
+    },
+    {
+      "name": "kebyar",
+      "author": "pinktentacle",
+      "description": "a Balinese gong kebyar in a village pavilion: it plays its piece, and you can lead it",
+      "tags": [
+        "gamelan",
+        "generative",
+        "grid"
+      ],
+      "repo": "https://github.com/pinktentacle/kebyar",
+      "cover": "screenshots/gamelan.png"
+    },
+    {
+      "name": "cham",
+      "author": "pinktentacle",
+      "description": "the ritual music of a Tibetan monastery on a feast day: horns, drums, cymbals and monks, and you lead the rite",
+      "tags": [
+        "ritual",
+        "drone",
+        "generative"
+      ],
+      "repo": "https://github.com/pinktentacle/cham",
+      "cover": "screenshots/court.png"
+    },
+    {
+      "name": "mani",
+      "author": "pinktentacle",
+      "description": "prayer wheels on a Himalayan hillside: spin them and their bells ring, or let the day play on its own",
+      "tags": [
+        "ambient",
+        "generative",
+        "physics"
+      ],
+      "repo": "https://github.com/pinktentacle/mani",
+      "cover": "screenshots/hillside.png"
+    },
+    {
+      "name": "luthier",
+      "author": "pinktentacle",
+      "description": "make an instrument, a marimba, a zither, drums or a flute, and hear what you made",
+      "tags": [
+        "physical modelling",
+        "instrument",
+        "toy"
+      ],
+      "repo": "https://github.com/pinktentacle/luthier",
+      "cover": "screenshots/frame.png"
+    },
+    {
+      "name": "cockatoo",
+      "author": "pinktentacle",
+      "description": "a cockatoo that listens to its teacher and talks back, sewing together pieces of what it heard",
+      "tags": [
+        "granular",
+        "sampler",
+        "toy"
+      ],
+      "repo": "https://github.com/pinktentacle/cockatoo",
+      "cover": "screenshots/lesson.png"
+    },
+    {
+      "name": "shingle",
+      "author": "pinktentacle",
+      "description": "the sea on a pebble beach: every stone the waves roll is a grain of sound",
+      "tags": [
+        "ambient",
+        "granular",
+        "physics"
+      ],
+      "repo": "https://github.com/pinktentacle/shingle",
+      "cover": "screenshots/beach.png"
+    },
+    {
+      "name": "howl",
+      "author": "pinktentacle",
+      "description": "a Juno-106 screaming into a distortion pedal, and a drum machine: the French-house groove",
+      "tags": [
+        "synth",
+        "drums",
+        "sequencer"
+      ],
+      "repo": "https://github.com/pinktentacle/howl",
+      "cover": "screenshots/playing.png"
+    },
+    {
+      "name": "elsewhere",
+      "author": "pinktentacle",
+      "description": "thirteen places to sit in and listen to: rain, the sea, a waterfall, the deep, forests, a night outside, a fire, a blizzard, a canyon, a summit",
+      "tags": [
+        "ambient",
+        "soundscape",
+        "physics"
+      ],
+      "repo": "https://github.com/pinktentacle/elsewhere",
+      "cover": "screenshots/summit.png"
+    },
+    {
+      "name": "rig",
+      "author": "pinktentacle",
+      "description": "two TB-303s, a TR-808 and a TR-909 on a grid: patterns, knobs that move, a song",
+      "tags": [
+        "drums",
+        "acid",
+        "sequencer"
+      ],
+      "repo": "https://github.com/pinktentacle/rig",
+      "cover": "screenshots/playing.png"
+    },
+    {
+      "name": "squelch",
+      "author": "pinktentacle",
+      "description": "a TB-303 bass line: the 303's circuit, its sequencer, a drive and a delay; grid and knobs optional",
+      "tags": [
+        "acid",
+        "synth",
+        "sequencer"
+      ],
+      "repo": "https://github.com/pinktentacle/squelch",
+      "cover": "screenshots/playing.png"
+    },
+    {
+      "name": "membrane",
+      "author": "pinktentacle",
+      "description": "a drum skin stretched over the grid: strike it and hear its modes, then glue its edges into a torus or a Klein bottle",
+      "tags": [
+        "physics",
+        "percussion",
+        "grid"
+      ],
+      "repo": "https://github.com/pinktentacle/membrane",
+      "cover": "screenshots/drum.png"
+    },
+    {
+      "name": "atom",
+      "author": "pinktentacle",
+      "description": "eight hydrogen atoms: light them and hear their electrons come down the real levels, every jump a spectral line",
+      "tags": [
+        "physics",
+        "generative",
+        "grid"
+      ],
+      "repo": "https://github.com/pinktentacle/atom",
+      "cover": "screenshots/cascade.png"
+    },
+    {
+      "name": "cercle",
+      "author": "pinktentacle",
+      "description": "a circle of drummers that plays what you tap, better: West African and Maghreb rhythms, solos, breaks",
+      "tags": [
+        "percussion",
+        "rhythm",
+        "grid"
+      ],
+      "repo": "https://github.com/pinktentacle/cercle",
+      "cover": "screenshots/groove.png"
+    },
+    {
+      "name": "tchak",
+      "author": "pinktentacle",
+      "description": "beatbox a groove into the microphone and a drummer and a bass player play it, better",
+      "tags": [
+        "drums",
+        "beatbox",
+        "generative"
+      ],
+      "repo": "https://github.com/pinktentacle/tchak",
+      "cover": "screenshots/groove.png"
+    },
+    {
+      "name": "glane",
+      "author": "pinktentacle",
+      "description": "a drum machine made of the sounds around you: it gleans the clean sounds of the room",
+      "tags": [
+        "drums",
+        "sampler",
+        "field recording"
+      ],
+      "repo": "https://github.com/pinktentacle/glane",
+      "cover": "screenshots/playing.png"
+    },
+    {
+      "name": "filet",
+      "author": "pinktentacle",
+      "description": "a net cast over the last two minutes of your playing: K3 catches the loop that closes best",
+      "tags": [
+        "looper",
+        "sampler"
+      ],
+      "repo": "https://github.com/pinktentacle/filet",
+      "cover": "screenshots/loops.png"
+    },
+    {
+      "name": "tailleur",
+      "author": "pinktentacle",
+      "description": "hum a tune: it is written down, given chords and dressed in a style",
+      "tags": [
+        "accompaniment",
+        "harmony",
+        "generative"
+      ],
+      "repo": "https://github.com/pinktentacle/tailleur",
+      "cover": "screenshots/suit-bossa.png"
+    },
+    {
+      "name": "parole",
+      "author": "pinktentacle",
+      "description": "say a phrase: it is repeated until it sings, then a band comes in under it",
+      "tags": [
+        "voice",
+        "looper",
+        "generative"
+      ],
+      "repo": "https://github.com/pinktentacle/parole",
+      "cover": "screenshots/melody.png"
+    },
+    {
+      "name": "trio",
+      "author": "pinktentacle",
+      "description": "play a MIDI keyboard freely: an upright bass and brushes follow your rubato",
+      "tags": [
+        "jazz",
+        "midi",
+        "accompaniment"
+      ],
+      "repo": "https://github.com/pinktentacle/trio",
+      "cover": "screenshots/trio.png"
+    },
+    {
+      "name": "repartie",
+      "author": "pinktentacle",
+      "description": "trade fours: you play four bars, it answers by developing your idea",
+      "tags": [
+        "jazz",
+        "improvisation",
+        "generative"
+      ],
+      "repo": "https://github.com/pinktentacle/repartie",
+      "cover": "screenshots/chart.png"
+    },
+    {
+      "name": "charpente",
+      "author": "pinktentacle",
+      "description": "record four layers of eight bars, draw the energy, and it raises a piece from them",
+      "tags": [
+        "arranger",
+        "sampler",
+        "grid"
+      ],
+      "repo": "https://github.com/pinktentacle/charpente",
+      "cover": "screenshots/roof.png"
+    },
+    {
+      "name": "metier",
+      "author": "pinktentacle",
+      "description": "a loom of eight weavers: each follows one rule, and its cloth is its sound, its beat and its picture",
+      "tags": [
+        "generative",
+        "synth",
+        "grid"
+      ],
+      "repo": "https://github.com/pinktentacle/metier",
+      "cover": "screenshots/loom.png"
+    },
+    {
+      "name": "drap",
+      "author": "pinktentacle",
+      "description": "a sheet on a line that you shake: its folds are the waveform, and a whole chord reads them",
+      "tags": [
+        "synth",
+        "physics",
+        "ambient"
+      ],
+      "repo": "https://github.com/pinktentacle/drap",
+      "cover": "screenshots/sheet.png"
+    },
+    {
+      "name": "mutants",
+      "author": "pinktentacle",
+      "description": "eight small creatures that sing softly together: keep the two you like, and breed a music by ear",
+      "tags": [
+        "ambient",
+        "generative",
+        "grid"
+      ],
+      "repo": "https://github.com/pinktentacle/mutants",
+      "cover": "screenshots/brood.png"
+    }
+  ]
+}
