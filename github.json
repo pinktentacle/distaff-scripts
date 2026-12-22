@@ -1,6 +1,6 @@
 {
  "catalog_name": "github",
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "entries": [
   {
    "project_name": "_taper",
@@ -2321,6 +2321,18 @@
    "pushed": "2026-08-02"
   },
   {
+   "project_name": "electron",
+   "project_url": "https://github.com/lamenawuer/electron",
+   "author": "lamenawuer",
+   "description": "Norns Emulation of the Behringer Neutron (ish)",
+   "tags": [
+    "grid"
+   ],
+   "stars": 0,
+   "created": "2026-12-21",
+   "pushed": "2026-12-21"
+  },
+  {
    "project_name": "elle",
    "project_url": "https://github.com/nzimas/elle",
    "author": "nzimas",
@@ -2418,7 +2430,7 @@
    "tags": [],
    "stars": 0,
    "created": "2025-11-01",
-   "pushed": "2026-12-19"
+   "pushed": "2026-12-21"
   },
   {
    "project_name": "ensemble_v11",
@@ -3438,7 +3450,8 @@
    ],
    "stars": 2,
    "created": "2022-01-23",
-   "pushed": "2026-12-20",
+   "pushed": "2026-12-21",
+   "discussion_url": "https://llllllll.co/t/gridofpoints/52122",
    "cover": "gridofpoints.png"
   },
   {
@@ -3685,7 +3698,7 @@
    "tags": [],
    "stars": 0,
    "created": "2026-12-17",
-   "pushed": "2026-12-18",
+   "pushed": "2026-12-21",
    "cover": "harold.png"
   },
   {
@@ -3803,7 +3816,7 @@
    "tags": [],
    "stars": 0,
    "created": "2026-12-17",
-   "pushed": "2026-12-18",
+   "pushed": "2026-12-21",
    "cover": "householder.png"
   },
   {
@@ -4484,7 +4497,7 @@
    ],
    "stars": 0,
    "created": "2026-12-18",
-   "pushed": "2026-12-18",
+   "pushed": "2026-12-21",
    "cover": "longevity.png"
   },
   {
@@ -5961,10 +5974,14 @@
   },
   {
    "project_name": "nexus",
-   "project_url": "https://github.com/lesjamusic/nexus",
-   "author": "lesjamusic",
+   "project_url": "https://github.com/lish-ship-it/nexus",
+   "author": "lish-ship-it",
    "description": "Generative chord sequencer for monome Norns. 15-chord diatonic palette, probabilistic triggering, playable Grid keys. MIDI + Crow output.",
-   "tags": [],
+   "tags": [
+    "crow",
+    "grid",
+    "midi"
+   ],
    "stars": 4,
    "created": "2025-12-29",
    "pushed": "2025-12-29"
@@ -7200,7 +7217,7 @@
    "tags": [],
    "stars": 7,
    "created": "2020-10-24",
-   "pushed": "2024-12-02",
+   "pushed": "2026-12-21",
    "discussion_url": "https://llllllll.co/t/pitfalls/37795"
   },
   {
@@ -8521,7 +8538,7 @@
    "tags": [],
    "stars": 1,
    "created": "2026-12-15",
-   "pushed": "2026-12-17",
+   "pushed": "2026-12-21",
    "cover": "shallows.png"
   },
   {
@@ -9412,10 +9429,13 @@
    "project_url": "https://github.com/glassgarden/temper",
    "author": "glassgarden",
    "description": "A two-channel texture machine for norns",
-   "tags": [],
+   "tags": [
+    "midi"
+   ],
    "stars": 0,
    "created": "2026-12-15",
-   "pushed": "2026-12-20"
+   "pushed": "2026-12-22",
+   "cover": "docs/img/home.png"
   },
   {
    "project_name": "template",
@@ -10149,7 +10169,7 @@
    ],
    "stars": 1,
    "created": "2026-12-17",
-   "pushed": "2026-12-17",
+   "pushed": "2026-12-21",
    "cover": "wilco.png"
   },
   {
