@@ -1,6 +1,6 @@
 {
  "catalog_name": "github",
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "entries": [
   {
    "project_name": "_taper",
@@ -200,7 +200,7 @@
     "crow",
     "grid"
    ],
-   "stars": 13,
+   "stars": 14,
    "created": "2022-03-03",
    "pushed": "2023-02-04"
   },
@@ -764,6 +764,18 @@
    "stars": 1,
    "created": "2019-11-14",
    "pushed": "2022-03-24"
+  },
+  {
+   "project_name": "aware",
+   "project_url": "https://github.com/vvisigoth/aware",
+   "author": "vvisigoth",
+   "description": "yet another norns sequencer",
+   "tags": [
+    "midi"
+   ],
+   "stars": 0,
+   "created": "2026-12-22",
+   "pushed": "2026-12-22"
   },
   {
    "project_name": "b-b-b-b-beat",
@@ -1943,6 +1955,18 @@
    "pushed": "2024-06-13"
   },
   {
+   "project_name": "dfk02",
+   "project_url": "https://github.com/aktsom/dfk02",
+   "author": "aktsom",
+   "description": "norns mod for dragonframe numlock pad",
+   "tags": [
+    "mod"
+   ],
+   "stars": 0,
+   "created": "2026-12-23",
+   "pushed": "2026-12-23"
+  },
+  {
    "project_name": "dimension-expander",
    "project_url": "https://github.com/emanuelep/dimension-expander",
    "author": "emanuelep",
@@ -2330,7 +2354,7 @@
    ],
    "stars": 0,
    "created": "2026-12-21",
-   "pushed": "2026-12-21"
+   "pushed": "2026-12-22"
   },
   {
    "project_name": "elle",
@@ -3698,7 +3722,7 @@
    "tags": [],
    "stars": 0,
    "created": "2026-12-17",
-   "pushed": "2026-12-21",
+   "pushed": "2026-12-22",
    "cover": "harold.png"
   },
   {
@@ -3713,6 +3737,18 @@
    "created": "2019-04-10",
    "pushed": "2020-11-22",
    "cover": "media/haven.jpg"
+  },
+  {
+   "project_name": "haze",
+   "project_url": "https://github.com/vvisigoth/haze",
+   "author": "vvisigoth",
+   "description": "norns ambience",
+   "tags": [
+    "midi"
+   ],
+   "stars": 0,
+   "created": "2026-12-22",
+   "pushed": "2026-12-22"
   },
   {
    "project_name": "headloop",
@@ -3816,7 +3852,7 @@
    "tags": [],
    "stars": 0,
    "created": "2026-12-17",
-   "pushed": "2026-12-21",
+   "pushed": "2026-12-22",
    "cover": "householder.png"
   },
   {
@@ -4497,7 +4533,7 @@
    ],
    "stars": 0,
    "created": "2026-12-18",
-   "pushed": "2026-12-21",
+   "pushed": "2026-12-22",
    "cover": "longevity.png"
   },
   {
@@ -6299,16 +6335,6 @@
    "pushed": "2021-01-19"
   },
   {
-   "project_name": "norns_csound",
-   "project_url": "https://github.com/daniel-mckemie/norns_csound",
-   "author": "daniel-mckemie",
-   "description": "A Csound engine wrapper and others for monome norns",
-   "tags": [],
-   "stars": 0,
-   "created": "2026-09-05",
-   "pushed": "2026-09-05"
-  },
-  {
    "project_name": "norns_edits",
    "project_url": "https://github.com/aidanreilly/norns_edits",
    "author": "aidanreilly",
@@ -7102,6 +7128,16 @@
    "cover": "cover.png"
   },
   {
+   "project_name": "patternome",
+   "project_url": "https://github.com/sunwukung/patternome",
+   "author": "sunwukung",
+   "description": "vibecoded bridge mod for patternflow and monome norn",
+   "tags": [],
+   "stars": 1,
+   "created": "2026-12-22",
+   "pushed": "2026-12-22"
+  },
+  {
    "project_name": "pedal-remapper",
    "project_url": "https://github.com/niksilver/pedal-remapper",
    "author": "niksilver",
@@ -7640,7 +7676,7 @@
    "tags": [
     "mod"
    ],
-   "stars": 6,
+   "stars": 7,
    "created": "2022-04-28",
    "pushed": "2022-04-28"
   },
@@ -8538,7 +8574,7 @@
    "tags": [],
    "stars": 1,
    "created": "2026-12-15",
-   "pushed": "2026-12-21",
+   "pushed": "2026-12-22",
    "cover": "shallows.png"
   },
   {
@@ -9458,7 +9494,7 @@
    ],
    "stars": 4,
    "created": "2026-10-19",
-   "pushed": "2026-12-08",
+   "pushed": "2026-12-22",
    "cover": "doc/cover.png"
   },
   {
@@ -10169,7 +10205,7 @@
    ],
    "stars": 1,
    "created": "2026-12-17",
-   "pushed": "2026-12-21",
+   "pushed": "2026-12-22",
    "cover": "wilco.png"
   },
   {
