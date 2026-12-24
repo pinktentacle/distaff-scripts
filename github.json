@@ -1,6 +1,6 @@
 {
  "catalog_name": "github",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "entries": [
   {
    "project_name": "_taper",
@@ -2223,6 +2223,18 @@
    "pushed": "2023-10-22"
   },
   {
+   "project_name": "easy-eth",
+   "project_url": "https://github.com/sasha-ilatovskii/easy-eth",
+   "author": "sasha-ilatovskii",
+   "description": "a norns mod to switch the ethernet port between client and router modes",
+   "tags": [
+    "mod"
+   ],
+   "stars": 0,
+   "created": "2026-03-21",
+   "pushed": "2026-03-21"
+  },
+  {
    "project_name": "easygrain",
    "project_url": "https://github.com/mhetrick/easygrain",
    "author": "mhetrick",
@@ -2454,7 +2466,7 @@
    "tags": [],
    "stars": 0,
    "created": "2025-11-01",
-   "pushed": "2026-12-21"
+   "pushed": "2026-12-23"
   },
   {
    "project_name": "ensemble_v11",
@@ -2609,7 +2621,7 @@
     "crow",
     "midi"
    ],
-   "stars": 20,
+   "stars": 21,
    "created": "2021-09-24",
    "pushed": "2022-11-26",
    "discussion_url": "https://llllllll.co/t/fall-generative-synth-sequencer/48991",
@@ -3326,7 +3338,7 @@
    "tags": [],
    "stars": 0,
    "created": "2026-08-20",
-   "pushed": "2026-12-17",
+   "pushed": "2026-12-23",
    "cover": "screenshot.png"
   },
   {
@@ -3368,13 +3380,13 @@
    "project_name": "greipr",
    "project_url": "https://github.com/sasha-ilatovskii/greipr",
    "author": "sasha-ilatovskii",
-   "description": "A MIDI mediator for Elektron Digitakt II, on monome norns and in the browser.",
+   "description": "A MIDI mediator for Elektron Digitakt I & II, on monome norns and in the browser.",
    "tags": [
     "midi"
    ],
-   "stars": 4,
+   "stars": 5,
    "created": "2026-12-07",
-   "pushed": "2026-12-19"
+   "pushed": "2026-12-24"
   },
   {
    "project_name": "grendy",
@@ -6196,7 +6208,7 @@
    "tags": [
     "midi"
    ],
-   "stars": 2,
+   "stars": 3,
    "created": "2020-09-22",
    "pushed": "2023-02-21",
    "discussion_url": "https://llllllll.co/t/composition-toolkit-blog-generative-techniques/35657/9",
@@ -7135,7 +7147,7 @@
    "tags": [],
    "stars": 1,
    "created": "2026-12-22",
-   "pushed": "2026-12-22"
+   "pushed": "2026-12-23"
   },
   {
    "project_name": "pedal-remapper",
@@ -7708,7 +7720,7 @@
    "tags": [
     "midi"
    ],
-   "stars": 20,
+   "stars": 21,
    "created": "2021-08-11",
    "pushed": "2021-08-18",
    "cover": "raindrops.png"
@@ -9945,7 +9957,7 @@
    ],
    "stars": 8,
    "created": "2025-02-23",
-   "pushed": "2026-12-19",
+   "pushed": "2026-12-23",
    "cover": "screenshot.png"
   },
   {
