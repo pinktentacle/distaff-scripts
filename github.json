@@ -1,6 +1,6 @@
 {
  "catalog_name": "github",
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "entries": [
   {
    "project_name": "_taper",
@@ -914,7 +914,7 @@
     "grid",
     "midi"
    ],
-   "stars": 19,
+   "stars": 20,
    "created": "2020-02-26",
    "pushed": "2026-02-05",
    "discussion_url": "https://llllllll.co/t/beets/30069",
@@ -2481,7 +2481,7 @@
    "tags": [],
    "stars": 0,
    "created": "2025-11-01",
-   "pushed": "2026-12-23"
+   "pushed": "2026-12-26"
   },
   {
    "project_name": "ensemble_v11",
@@ -3353,7 +3353,7 @@
    "tags": [],
    "stars": 0,
    "created": "2026-08-20",
-   "pushed": "2026-12-25",
+   "pushed": "2026-12-26",
    "cover": "screenshot.png"
   },
   {
@@ -5993,7 +5993,7 @@
    ],
    "stars": 0,
    "created": "2026-01-02",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "project_name": "ndls",
@@ -8160,7 +8160,7 @@
     "crow",
     "grid"
    ],
-   "stars": 29,
+   "stars": 30,
    "created": "2021-12-05",
    "pushed": "2024-09-18",
    "cover": "lib/doc/img/rpls_cover.gif"
@@ -9086,7 +9086,7 @@
    "author": "notrobintaylor",
    "description": "Fun delay / looping / sampling script for Monome Norns inspired by a certain eurorack module.",
    "tags": [],
-   "stars": 5,
+   "stars": 6,
    "created": "2026-05-29",
    "pushed": "2026-10-04"
   },
@@ -9972,7 +9972,7 @@
    ],
    "stars": 8,
    "created": "2025-02-23",
-   "pushed": "2026-12-25",
+   "pushed": "2026-12-26",
    "cover": "screenshot.png"
   },
   {
