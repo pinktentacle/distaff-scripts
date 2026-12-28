@@ -1,6 +1,6 @@
 {
  "catalog_name": "github",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "entries": [
   {
    "project_name": "_taper",
@@ -2481,7 +2481,7 @@
    "tags": [],
    "stars": 0,
    "created": "2025-11-01",
-   "pushed": "2026-12-26"
+   "pushed": "2026-12-28"
   },
   {
    "project_name": "ensemble_v11",
@@ -2966,7 +2966,7 @@
    ],
    "stars": 0,
    "created": "2026-11-16",
-   "pushed": "2026-12-05",
+   "pushed": "2026-12-28",
    "cover": "doc/four-on-device.png"
   },
   {
@@ -3353,7 +3353,7 @@
    "tags": [],
    "stars": 0,
    "created": "2026-08-20",
-   "pushed": "2026-12-26",
+   "pushed": "2026-12-28",
    "cover": "screenshot.png"
   },
   {
@@ -5460,7 +5460,7 @@
     "grid",
     "midi"
    ],
-   "stars": 4,
+   "stars": 5,
    "created": "2022-01-12",
    "pushed": "2024-10-25",
    "discussion_url": "https://llllllll.co/t/46556"
@@ -6872,7 +6872,7 @@
     "grid",
     "midi"
    ],
-   "stars": 19,
+   "stars": 20,
    "created": "2020-03-05",
    "pushed": "2024-08-23",
    "cover": "lib/doc/logo-01.png"
@@ -9972,7 +9972,7 @@
    ],
    "stars": 8,
    "created": "2025-02-23",
-   "pushed": "2026-12-26",
+   "pushed": "2026-12-28",
    "cover": "screenshot.png"
   },
   {
