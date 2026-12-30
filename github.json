@@ -1,6 +1,6 @@
 {
  "catalog_name": "github",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "entries": [
   {
    "project_name": "_taper",
@@ -226,7 +226,7 @@
     "crow",
     "midi"
    ],
-   "stars": 12,
+   "stars": 13,
    "created": "2022-01-21",
    "pushed": "2022-05-26",
    "cover": "img/acid-test2.png"
@@ -2966,7 +2966,7 @@
    ],
    "stars": 0,
    "created": "2026-11-16",
-   "pushed": "2026-12-28",
+   "pushed": "2026-12-30",
    "cover": "doc/four-on-device.png"
   },
   {
@@ -8503,7 +8503,7 @@
    "tags": [],
    "stars": 0,
    "created": "2026-11-13",
-   "pushed": "2026-11-27"
+   "pushed": "2026-12-29"
   },
   {
    "project_name": "sea_quince",
