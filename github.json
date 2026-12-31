@@ -1,6 +1,6 @@
 {
  "catalog_name": "github",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "entries": [
   {
    "project_name": "_taper",
@@ -226,7 +226,7 @@
     "crow",
     "midi"
    ],
-   "stars": 13,
+   "stars": 14,
    "created": "2022-01-21",
    "pushed": "2022-05-26",
    "cover": "img/acid-test2.png"
@@ -2554,7 +2554,7 @@
    ],
    "stars": 52,
    "created": "2024-09-24",
-   "pushed": "2026-08-29",
+   "pushed": "2026-12-31",
    "discussion_url": "https://llllllll.co/t/eterna/73584"
   },
   {
@@ -2964,7 +2964,7 @@
    "tags": [
     "midi"
    ],
-   "stars": 0,
+   "stars": 2,
    "created": "2026-11-16",
    "pushed": "2026-12-30",
    "cover": "doc/four-on-device.png"
@@ -5558,7 +5558,7 @@
     "midi",
     "nb"
    ],
-   "stars": 1,
+   "stars": 2,
    "created": "2026-11-14",
    "pushed": "2026-11-25",
    "cover": "doc/muses-loop-cover.jpg"
@@ -6045,7 +6045,7 @@
     "grid",
     "midi"
    ],
-   "stars": 4,
+   "stars": 5,
    "created": "2025-12-29",
    "pushed": "2025-12-29"
   },
@@ -8421,7 +8421,7 @@
     "midi",
     "nb"
    ],
-   "stars": 1,
+   "stars": 2,
    "created": "2023-07-23",
    "pushed": "2023-09-25"
   },
@@ -9473,7 +9473,7 @@
    ],
    "stars": 0,
    "created": "2026-12-15",
-   "pushed": "2026-12-28"
+   "pushed": "2026-12-30"
   },
   {
    "project_name": "teletype",
