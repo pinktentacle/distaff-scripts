@@ -1,6 +1,6 @@
 {
  "catalog_name": "github",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "entries": [
   {
    "project_name": "_taper",
@@ -686,7 +686,7 @@
    "author": "kurogedelic",
    "description": "norns script of lake drone or sound",
    "tags": [],
-   "stars": 2,
+   "stars": 3,
    "created": "2025-05-19",
    "pushed": "2025-05-30",
    "discussion_url": "https://llllllll.co/t/avonlea/71994",
@@ -836,6 +836,17 @@
    "stars": 0,
    "created": "2021-05-19",
    "pushed": "2021-05-19"
+  },
+  {
+   "project_name": "barclaude",
+   "project_url": "https://github.com/danielrigler/barclaude",
+   "author": "danielrigler",
+   "description": "Two-voice stereo looper for monome norns.",
+   "tags": [],
+   "stars": 0,
+   "created": "2026-12-31",
+   "pushed": "2026-12-31",
+   "cover": "docs/1.png"
   },
   {
    "project_name": "barcode",
@@ -3879,7 +3890,7 @@
    "tags": [],
    "stars": 0,
    "created": "2026-12-17",
-   "pushed": "2026-12-28",
+   "pushed": "2026-12-31",
    "cover": "householder.png"
   },
   {
