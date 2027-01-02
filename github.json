@@ -1,6 +1,6 @@
 {
  "catalog_name": "github",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "entries": [
   {
    "project_name": "_taper",
@@ -845,8 +845,7 @@
    "tags": [],
    "stars": 0,
    "created": "2026-12-31",
-   "pushed": "2026-12-31",
-   "cover": "docs/1.png"
+   "pushed": "2027-01-02"
   },
   {
    "project_name": "barcode",
@@ -2565,7 +2564,7 @@
    ],
    "stars": 52,
    "created": "2024-09-24",
-   "pushed": "2026-12-31",
+   "pushed": "2027-01-02",
    "discussion_url": "https://llllllll.co/t/eterna/73584"
   },
   {
@@ -4145,8 +4144,8 @@
   },
   {
    "project_name": "justdraw",
-   "project_url": "https://github.com/williamthazard/justdraw",
-   "author": "williamthazard",
+   "project_url": "https://github.com/hazardous-vibes/justdraw",
+   "author": "hazardous-vibes",
    "description": "a drawing instrument for monome norns and a one by wacom tablet",
    "tags": [
     "crow",
@@ -6842,7 +6841,7 @@
    "tags": [],
    "stars": 4,
    "created": "2019-04-11",
-   "pushed": "2026-12-28"
+   "pushed": "2027-01-01"
   },
   {
    "project_name": "orbits",
@@ -8159,7 +8158,7 @@
     "arc",
     "grid"
    ],
-   "stars": 13,
+   "stars": 14,
    "created": "2024-09-30",
    "pushed": "2026-02-01"
   },
@@ -8405,7 +8404,7 @@
    ],
    "stars": 11,
    "created": "2022-09-17",
-   "pushed": "2026-05-24"
+   "pushed": "2027-01-02"
   },
   {
    "project_name": "schicksalslied_2",
@@ -9350,8 +9349,8 @@
   },
   {
    "project_name": "tabletseq",
-   "project_url": "https://github.com/williamthazard/tabletseq",
-   "author": "williamthazard",
+   "project_url": "https://github.com/hazardous-vibes/tabletseq",
+   "author": "hazardous-vibes",
    "description": "a drawing sequencer for monome norns and a one by wacom tablet",
    "tags": [
     "crow",
